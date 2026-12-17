@@ -1,0 +1,16 @@
+# Local trials and generated reports
+/reports/
+/tests/
+
+# Source recording and local transcription exports
+*.mp4
+*.srt
+/王处小课堂-*.txt
+/王处小课堂-*.html
+
+# Local tooling
+/.agents/
+/.codex/
+/node_modules/
+.DS_Store
+Thumbs.db

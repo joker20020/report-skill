@@ -1,0 +1,4 @@
+interface:
+  display_name: "report-skill"
+  short_description: "先问清你的实际贡献和证据，再写周报、年终述职和项目复盘，输出 Markdown"
+  default_prompt: "请用 $report-skill 和我一起梳理工作。先问读者和目的，再追问关键事实，等我回答后写成 Markdown 总结报告。"
